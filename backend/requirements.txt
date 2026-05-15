@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+prophet
+statsmodels
+sqlalchemy
+python-multipart
+joblib
+pydantic
+sqlite-utils
+pytest
+pytest-cov
